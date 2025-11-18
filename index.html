@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Artemis Artesanias</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a data-categoria="tejido" class="activo">Tejido</a>
+      <a data-categoria="collares">Collares</a>
+      <a data-categoria="pulseras">Pulseras</a>
+      <a data-categoria="aros">Aros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="images/logo-Photoroom.png" width="230px">
+    <p>Donde tu esencia toma forma</p>
+  </section>
+
+  <section id="tejido" class="productos activo">
+    <h2 class="titulo-seccion">Artesanías de Tejido</h2>
+    <div class="producto" data-images="images/tejido/amigurumis/amigurumi juanc.jpg, images/tejido/amigurumis/chimuelo.jpg, images/tejido/amigurumis/amigurumi spiderman.jpg" data-descripcion="Colección de amigurumis tejidos a mano.">
+      <img src="images/tejido/amigurumis/chimuelo.jpg" alt="Amigurumi" />
+      <h3>Amigurumis</h3>
+    </div>
+    <div class="producto" data-images="images/tejido/llaveros/llavero1.jpg, images/tejido/llaveros/llavero2.jpg, images/tejido/llaveros/llavero3.jpg" data-descripcion="Llaveros tejidos con diseños únicos.">
+      <img src="images/tejido/llaveros/llavero1.jpg" alt="Llaveros tejidos" />
+      <h3>Llaveros</h3>
+    </div>
+    <div class="producto" data-images="images/tejido/decoraciones/deco1.jpeg, images/tejido/decoraciones/deco2.jpeg" data-descripcion="Decoraciones para el hogar en tejido.">
+      <img src="images/tejido/decoraciones/deco2.jpeg" alt="Decoraciones tejidas" />
+      <h3>Decoraciones</h3>
+    </div>
+    <div class="producto" data-images="images/tejido/ramos/ramo1.jpg, images/tejido/ramos/ramo2.jpg" data-descripcion="Ramos tejidos para ocasiones especiales.">
+      <img src="images/tejido/ramos/ramo1.jpg" alt="Ramos tejidos" />
+      <h3>Ramos</h3>
+    </div>
+  </section>
+
+  <section id="collares" class="productos">
+    <h2 class="titulo-seccion">Collares Artesanales</h2>
+    <div class="producto" data-images="images/collares/chokers/choker3.jpg, images/collares/chokers/choker1.jpg" data-descripcion="Chokers artesanales con detalles finos.">
+      <img src="images/collares/chokers/choker3.jpg" alt="Chokers" />
+      <h3>Chokers</h3>
+    </div>
+    <div class="producto" data-images="images/collares/collares/collar1.jpg, images/collares/collares/collar2.jpg" data-descripcion="Collares artesanales variados.">
+      <img src="images/collares/collares/collar1.jpg" alt="Collares" />
+      <h3>Collares</h3>
+    </div>
+  </section>
+
+  <section id="pulseras" class="productos">
+    <h2 class="titulo-seccion">Pulseras Artesanales</h2>
+    <div class="producto" data-images="images/pulseras/tejidas/pulsera tejida.jpg, images/pulseras/tejidas/pulsera tejida3.jpg" data-descripcion="Pulseras tejidas con patrones originales.">
+      <img src="images/pulseras/tejidas/pulsera tejida.jpg" alt="Pulseras tejidas" />
+      <h3>Tejidas con patrones</h3>
+    </div>
+    <div class="producto" data-images="images/pulseras/perlas/perlas1.jpg, images/pulseras/perlas/perlas2.jpg" data-descripcion="Pulseras de perlas elegantes.">
+      <img src="images/pulseras/perlas/perlas1.jpg" alt="Pulsera de perlas" />
+      <h3>De perlas</h3>
+    </div>
+    <div class="producto" data-images="images/pulseras/mostacillas/pulsera mostacilla2.jpg, images/pulseras/mostacillas/mostacilla1.jpg" data-descripcion="Pulseras de mostacillas coloridas.">
+      <img src="images/pulseras/mostacillas/pulsera mostacilla2.jpg" alt="Pulsera de mostacillas" />
+      <h3>De mostacillas</h3>
+    </div>
+    <div class="producto" data-images="images/pulseras/macrame/pulsera macrame 1.jpg, images/pulseras/macrame/pulsera macrame 3.jpg" data-descripcion="Pulseras de macramé ajustables.">
+      <img src="images/pulseras/macrame/pulsera macrame 1.jpg" alt="Pulsera de macramé" />
+      <h3>De macramé</h3>
+    </div>
+  </section>
+
+  <section id="aros" class="productos">
+    <h2 class="titulo-seccion">Aros Artesanales</h2>
+    <div class="producto" data-images="images/aros/metalicos/aro metalico1.jpg, images/aros/metalicos/aro metalico.jpg" data-descripcion="aros metalicos con diseños modernos.">
+      <img src="images/aros/metalicos/aro metalico1.jpg" alt="Aros metalicos" />
+      <h3>Aros metalicos</h3>
+    </div>
+    <div class="producto" data-images="images/aros/porcelana/aro1.jpeg, images/aros/porcelana/aro2.jpeg" data-descripcion="Aros de porcelana hechos a mano.">
+      <img src="images/aros/porcelana/aro1.jpeg" alt="Aros de porcelana" />
+      <h3>Aros de porcelana fria</h3>
+    </div>
+  </section>
+
+  <footer id="contacto">
+    <p>Contáctanos:</p>
+    <div class="social">
+      <a href="https://instagram.artmis.artesanias" target="_blank">Instagram: artmis.artesanias</a>
+      <a href="mailto:jimenezrocio0680@gmail.com">correo: jimenezrocio0680@gmail.com</a>
+    </div>
+    <p class="copy">&copy; 2025 Artemis Artesanías</p>
+  </footer>
+
+  <!-- Modal Carrusel -->
+  <div class="modal" id="modal-producto" aria-hidden="true">
+    <div class="modal-overlay" data-close></div>
+    <div class="modal-contenido" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+      <button class="modal-cerrar" aria-label="Cerrar" data-close>&times;</button>
+      <div class="modal-header">
+        <h3 id="modal-titulo"></h3>
+        <p class="modal-descripcion"></p>
+      </div>
+      <div class="carrusel">
+        <button class="ctrl prev" aria-label="Anterior" data-prev>&#10094;</button>
+        <img class="carrusel-imagen" src="" alt="" />
+        <button class="ctrl next" aria-label="Siguiente" data-next>&#10095;</button>
+      </div>
+      <div class="carrusel-indicadores" role="tablist"></div>
+    </div>
+  </div>
+
+  <script>
+    const enlaces = document.querySelectorAll('nav a[data-categoria]');
+    const secciones = document.querySelectorAll('.productos');
+
+    enlaces.forEach(enlace => {
+      enlace.addEventListener('click', () => {
+        enlaces.forEach(e => e.classList.remove('activo'));
+        enlace.classList.add('activo');
+
+        const categoria = enlace.getAttribute('data-categoria');
+        secciones.forEach(sec => {
+          sec.id === categoria ? sec.classList.add('activo') : sec.classList.remove('activo');
+        });
+      });
+    });
+
+    // Modal y carrusel
+    const modal = document.getElementById('modal-producto');
+    const modalOverlay = modal.querySelector('.modal-overlay');
+    const modalCloseEls = modal.querySelectorAll('[data-close]');
+    const tituloEl = modal.querySelector('#modal-titulo');
+    const descripcionEl = modal.querySelector('.modal-descripcion');
+    const imagenEl = modal.querySelector('.carrusel-imagen');
+    const prevBtn = modal.querySelector('[data-prev]');
+    const nextBtn = modal.querySelector('[data-next]');
+    const indicadoresEl = modal.querySelector('.carrusel-indicadores');
+
+    let imagenesActuales = [];
+    let indiceActual = 0;
+
+    function abrirModal(producto) {
+      const titulo = producto.querySelector('h3')?.textContent || 'Producto';
+      const descripcion = producto.getAttribute('data-descripcion') || '';
+      const imagenes = (producto.getAttribute('data-images') || '')
+        .split(',')
+        .map(u => u.trim())
+        .filter(Boolean);
+
+      if (!imagenes.length) return;
+
+      imagenesActuales = imagenes;
+      indiceActual = 0;
+      tituloEl.textContent = titulo;
+      descripcionEl.textContent = descripcion;
+      renderImagen();
+      renderIndicadores();
+
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      modal.classList.add('abierto');
+    }
+
+    function cerrarModal() {
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      modal.classList.remove('abierto');
+    }
+
+    function renderImagen() {
+      const src = imagenesActuales[indiceActual];
+      imagenEl.src = src;
+      imagenEl.alt = tituloEl.textContent + ' - imagen ' + (indiceActual + 1);
+      actualizarIndicadores();
+    }
+
+    function renderIndicadores() {
+      indicadoresEl.innerHTML = '';
+      imagenesActuales.forEach((_, i) => {
+        const btn = document.createElement('button');
+        btn.className = 'indicador' + (i === indiceActual ? ' activo' : '');
+        btn.setAttribute('aria-label', 'Ir a la imagen ' + (i + 1));
+        btn.addEventListener('click', () => {
+          indiceActual = i;
+          renderImagen();
+        });
+        indicadoresEl.appendChild(btn);
+      });
+    }
+
+    function actualizarIndicadores() {
+      const botones = indicadoresEl.querySelectorAll('.indicador');
+      botones.forEach((b, i) => {
+        if (i === indiceActual) b.classList.add('activo');
+        else b.classList.remove('activo');
+      });
+    }
+
+    function anterior() {
+      indiceActual = (indiceActual - 1 + imagenesActuales.length) % imagenesActuales.length;
+      renderImagen();
+    }
+
+    function siguiente() {
+      indiceActual = (indiceActual + 1) % imagenesActuales.length;
+      renderImagen();
+    }
+
+    prevBtn.addEventListener('click', anterior);
+    nextBtn.addEventListener('click', siguiente);
+    modalOverlay.addEventListener('click', cerrarModal);
+    modalCloseEls.forEach(el => el.addEventListener('click', cerrarModal));
+    document.addEventListener('keydown', (e) => {
+      if (modal.classList.contains('abierto')) {
+        if (e.key === 'Escape') cerrarModal();
+        if (e.key === 'ArrowLeft') anterior();
+        if (e.key === 'ArrowRight') siguiente();
+      }
+    });
+
+    // Click en tarjetas de producto
+    document.querySelectorAll('.productos .producto').forEach(card => {
+      card.style.cursor = 'pointer';
+      card.addEventListener('click', () => abrirModal(card));
+    });
+  </script>
+</body>
+</html>

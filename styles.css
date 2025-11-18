@@ -1,0 +1,296 @@
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Variables de color */
+:root {
+  --verde-oliva: #ADC375;
+  --negro: #272626;
+  --blanco: #ffff;
+  --gris-claro: #f9f9f9;
+}
+
+/* BODY */
+body {
+  background-color: var(--gris-claro);
+  color: var(--negro);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+header {
+  background-color: var(--negro);
+  color: var(--blanco);
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: var(--verde-oliva);
+}
+
+nav {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--blanco);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.4rem 0.6rem;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+nav a:hover,
+nav a.activo {
+  background-color: var(--verde-oliva);
+  color: var(--blanco);
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  background-color: var(--verde-oliva);
+  color: var(--blanco);
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+/* PRODUCTOS */
+.productos {
+  display: none;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem 1rem;
+  background-color: var(--blanco);
+  transition: opacity 0.3s ease;
+}
+
+.productos.activo {
+  display: flex;
+}
+
+.titulo-seccion {
+  width: 100%;
+  text-align: center;
+  color: var(--verde-oliva);
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+/* Producto individual */
+.producto {
+  background-color: var(--gris-claro);
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 1rem;
+  max-width: 280px;
+  flex: 1 1 280px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+}
+
+.producto:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.producto img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 0.8rem;
+}
+
+/* Producto título */
+.producto h3 {
+  font-size: 1.1rem;
+  color: var(--verde-oliva);
+  font-weight: 600;
+}
+
+/* FOOTER */
+footer {
+  background-color: var(--negro);
+  color: var(--blanco);
+  text-align: center;
+  padding: 2rem 1rem;
+  margin-top: auto;
+}
+
+footer p {
+  margin-bottom: 0.6rem;
+  font-weight: 500;
+}
+
+footer .social {
+  margin-bottom: 1rem;
+}
+
+footer .social a {
+  color: var(--verde-oliva);
+  margin: 0 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer .social a:hover {
+  color: var(--blanco);
+}
+
+footer .copy {
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+/* MODAL & CARRUSEL */
+.modal {
+  position: fixed;
+  inset: 0;
+  display: none;
+  z-index: 1000;
+}
+
+.modal.abierto { display: block; }
+
+.modal-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  backdrop-filter: blur(2px);
+}
+
+.modal-contenido {
+  position: relative;
+  max-width: 960px;
+  width: 92vw;
+  margin: 6vh auto;
+  background: var(--blanco);
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+  padding: 1rem 1rem 1.5rem;
+}
+
+.modal-cerrar {
+  position: absolute;
+  top: 0.4rem;
+  right: 0.6rem;
+  font-size: 1.8rem;
+  line-height: 1;
+  background: transparent;
+  border: 0;
+  color: #333;
+  cursor: pointer;
+}
+
+.modal-header {
+  padding: 0.5rem 0.5rem 1rem;
+}
+
+.modal-header h3 {
+  color: var(--verde-oliva);
+  margin-bottom: 0.25rem;
+}
+
+.modal-descripcion {
+  color: #444;
+  font-size: 0.95rem;
+}
+
+.carrusel {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.carrusel-imagen {
+  width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.ctrl {
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  border: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.carrusel-indicadores {
+  display: flex;
+  justify-content: center;
+  gap: 0.4rem;
+  margin-top: 0.8rem;
+}
+
+.carrusel-indicadores .indicador {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #d0d0d0;
+  border: none;
+  cursor: pointer;
+}
+
+.carrusel-indicadores .indicador.activo {
+  background: var(--verde-oliva);
+}
+
+/* MEDIA QUERIES */
+
+/* Tablets */
+@media (max-width: 768px) {
+  header {
+    justify-content: center;
+    gap: 1rem;
+  }
+  nav {
+    justify-content: center;
+    gap: 1rem;
+  }
+  .modal-contenido {
+    margin: 4vh auto;
+    padding: 0.75rem;
+  }
+  .ctrl { width: 36px; height: 36px; }
+}
+

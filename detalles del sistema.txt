@@ -1,0 +1,258 @@
+================================================================================
+
+
+================================================================================
+CARACTERÍSTICAS Y FUNCIONALIDADES
+================================================================================
+
+1. NAVEGACIÓN DINÁMICA
+   - Cambio de secciones mediante clic en categorías
+   - Indicador visual de categoría activa
+   - Transiciones suaves entre secciones
+   - Diseño sticky para acceso rápido
+
+2. SISTEMA DE CARRUSEL MODAL
+   - Visualización ampliada de productos
+   - Múltiples imágenes por producto
+   - Navegación mediante:
+     * Flechas laterales (prev/next)
+     * Indicadores de posición (clickeables)
+     * Teclado (flechas izquierda/derecha)
+     * Escape para cerrar
+   - Overlay con efecto blur
+   - Imágenes responsive con object-fit: contain
+
+3. DISEÑO RESPONSIVE
+   - Media queries para tablets (max-width: 768px)
+   - Ajustes automáticos de tamaños
+   - Navegación adaptativa
+   - Modal optimizado para móviles
+
+4. ACCESIBILIDAD
+   - Atributos ARIA (aria-label, aria-hidden, aria-modal)
+   - Navegación por teclado
+   - Roles semánticos
+   - Contraste adecuado de colores
+
+5. EFECTOS VISUALES
+   - Hover effects en tarjetas (transform, box-shadow)
+   - Transiciones CSS
+   - Backdrop blur en modal
+   - Indicadores visuales de estado
+DETALLES DEL SISTEMA - ARTEMIS ARTESANÍAS 3.0
+================================================================================
+
+DESCRIPCIÓN DEL SISTEMA
+================================================================================
+
+Artemis Artesanías 3.0 es una página web de exhibición de productos artesanales
+diseñada para mostrar el catálogo de productos hechos a mano. El sistema funciona
+como una galería interactiva que permite a los visitantes explorar diferentes
+categorías de productos artesanales mediante una interfaz intuitiva.
+
+El sitio web presenta una estructura de navegación por categorías que permite
+visualizar productos agrupados en:
+- Artesanías de Tejido (Amigurumis, Llaveros, Decoraciones, Ramos)
+- Collares Artesanales (Chokers, Collares tradicionales)
+- Pulseras Artesanales (Tejidas, Perlas, Mostacillas, Macramé)
+- Aros Artesanales (Metálicos, Porcelana fría)
+
+Además, incluye un sistema de carrusel modal que permite visualizar múltiples
+imágenes de cada producto con funcionalidad de navegación por flechas y
+teclado.
+
+================================================================================
+TECNOLOGÍAS UTILIZADAS
+================================================================================
+
+1. HTML5
+   - Estructura semántica del documento
+   - Etiquetas semánticas (header, nav, section, footer)
+   - Atributos de accesibilidad (aria-label, aria-hidden, role)
+   - Meta tags para responsive design y charset UTF-8
+
+2. CSS3
+   - CSS Variables (Custom Properties) para gestión de colores
+   - Flexbox para layouts flexibles
+   - Grid para estructura del carrusel
+   - Media queries para diseño responsive
+   - Transiciones y transformaciones (hover effects)
+   - Sticky positioning para navegación
+   - Backdrop-filter para efectos de blur en modales
+
+3. JavaScript Vanilla (ES6+)
+   - Manipulación del DOM
+   - Event Listeners para interactividad
+   - Gestión de estado del modal y carrusel
+   - Navegación por teclado (Arrow keys, Escape)
+   - Closure y funciones de alto nivel
+   - Programación orientada a eventos
+
+4. Sin Dependencias Externas
+   - No utiliza frameworks (React, Vue, Angular, etc.)
+   - No requiere librerías JavaScript externas
+   - Página completamente autocontenida
+   - Carga rápida y rendimiento optimizado
+
+================================================================================
+ARQUITECTURA Y ESTRUCTURA DEL SISTEMA
+================================================================================
+
+1. ESTRUCTURA DE ARCHIVOS
+   -----------------------
+   /
+   ├── index.html              (Página principal con estructura HTML)
+   ├── styles.css              (Hoja de estilos principal)
+   ├── images/                 (Carpeta de imágenes)
+   │   ├── logo-Photoroom.png  (Logo del negocio)
+   │   ├── tejido/             (Categoría: Productos tejidos)
+   │   │   ├── amigurumis/     (Subcategoría)
+   │   │   ├── decoraciones/   (Subcategoría)
+   │   │   ├── llaveros/       (Subcategoría)
+   │   │   └── ramos/          (Subcategoría)
+   │   ├── collares/           (Categoría: Collares)
+   │   │   ├── chokers/        (Subcategoría)
+   │   │   └── collares/       (Subcategoría)
+   │   ├── pulseras/           (Categoría: Pulseras)
+   │   │   ├── macrame/        (Subcategoría)
+   │   │   ├── mostacillas/    (Subcategoría)
+   │   │   ├── perlas/         (Subcategoría)
+   │   │   └── tejidas/        (Subcategoría)
+   │   └── aros/               (Categoría: Aros)
+   │       ├── metalicos/      (Subcategoría)
+   │       └── porcelana/      (Subcategoría)
+
+2. ESTRUCTURA HTML
+   ----------------
+   El documento HTML está organizado en las siguientes secciones:
+
+   a) HEAD
+      - Meta tags (charset, viewport)
+      - Título de la página
+      - Enlace a hoja de estilos CSS
+
+   b) BODY
+      - HEADER: Barra de navegación sticky con categorías
+      - SECTION HERO: Banner principal con logo y eslogan
+      - SECTIONS PRODUCTOS: Cuatro secciones de productos (una por categoría)
+         * Cada sección contiene tarjetas de producto con:
+           - Imagen representativa
+           - Título del producto
+           - Atributos data-images y data-descripcion para el carrusel
+      - FOOTER: Información de contacto con redes sociales
+      - MODAL: Componente modal para visualización de carrusel de imágenes
+
+3. ESTRUCTURA CSS
+   --------------
+   La hoja de estilos está organizada en bloques principales:
+
+   a) RESET: Reset básico y configuraciones generales
+   b) VARIABLES: Definición de colores y valores reutilizables
+   c) BODY: Estilos del contenedor principal
+   d) HEADER: Estilos de navegación
+   e) HERO: Estilos del banner principal
+   f) PRODUCTOS: Estilos de las secciones de productos
+   g) FOOTER: Estilos del pie de página
+   h) MODAL & CARRUSEL: Estilos del modal y carrusel de imágenes
+   i) MEDIA QUERIES: Estilos responsive para tablets y móviles
+
+4. ESTRUCTURA JAVASCRIPT
+   ---------------------
+   El script está dividido en tres bloques funcionales:
+
+   a) NAVEGACIÓN POR CATEGORÍAS
+      - Event listeners en enlaces de navegación
+      - Toggle de clases activas
+      - Cambio dinámico de secciones visibles
+
+   b) SISTEMA MODAL
+      - Función abrirModal(): Abre el modal con datos del producto
+      - Función cerrarModal(): Cierra el modal y restaura scroll
+      - Gestión de atributos de accesibilidad
+
+   c) CARRUSEL DE IMÁGENES
+      - Variables de estado (imagenesActuales, indiceActual)
+      - Función renderImagen(): Actualiza imagen visible
+      - Función renderIndicadores(): Crea botones de navegación
+      - Función actualizarIndicadores(): Actualiza estado activo
+      - Función anterior() y siguiente(): Navegación circular
+      - Event listeners para:
+        * Botones prev/next
+        * Cerrar modal (click overlay o botón X)
+        * Navegación por teclado (Escape, Arrow keys)
+        * Indicadores de posición
+      - Click en tarjetas de producto para abrir modal
+6. GESTIÓN DE IMÁGENES
+   - Organización jerárquica por categorías
+   - Lazy loading potencial (imágenes cargan bajo demanda)
+   - Optimización para diferentes resoluciones
+
+================================================================================
+PALETA DE COLORES
+================================================================================
+
+- Verde Oliva (#ADC375): Color principal, utilizado para acentos
+- Negro (#272626): Color de texto y header/footer
+- Blanco (#FFFFFF): Fondo de secciones y texto en dark sections
+- Gris Claro (#F9F9F9): Fondo de cuerpo y tarjetas de producto
+
+================================================================================
+INTERACTIVIDAD Y CONTROL DE ESTADO
+================================================================================
+
+El sistema utiliza JavaScript vanilla para gestionar el estado sin necesidad
+de frameworks. Los estados principales son:
+
+1. CATEGORÍA ACTIVA
+   - Se controla mediante clases CSS
+   - Solo una sección visible a la vez
+   - Cambio instantáneo sin recarga
+
+2. MODAL ABIERTO/CERRADO
+   - Controlado por clase 'abierto'
+   - Prevención de scroll cuando está abierto
+   - Gestión de atributos ARIA
+
+3. IMAGEN ACTUAL DEL CARRUSEL
+   - Índice que referencia la imagen visible
+   - Actualización sincronizada de imagen e indicadores
+   - Navegación circular (loop infinito)
+
+================================================================================
+OPTIMIZACIONES Y MEJORES PRÁCTICAS
+================================================================================
+
+1. RENDIMIENTO
+   - Sin dependencias externas
+   - CSS con variables para mantenimiento
+   - Selectores eficientes
+   - Transiciones hardware-accelerated
+
+2. MANTENIBILIDAD
+   - Código semántico y legible
+   - Organización por funcionalidad
+   - Comentarios explicativos
+   - Separación de concerns
+
+3. ESCALABILIDAD
+   - Fácil adición de nuevas categorías
+   - Estructura de carpetas organizada
+   - Patrón de datos consistente
+
+4. USABILIDAD
+   - Navegación intuitiva
+   - Feedback visual inmediato
+   - Múltiples métodos de interacción
+   - Diseño limpio y enfocado
+
+================================================================================
+CONTACTO
+================================================================================
+
+- Instagram: artmis.artesanias
+- Email: jimenezrocio0680@gmail.com
+
+================================================================================
+Fecha de documentación: 2025
+================================================================================
+
